@@ -1,2 +1,2 @@
 Welcome to the NEWRconHackBySoupCS wiki!
-![](https://imgur.com/Vkuv7yr)
+![](https://i.imgur.com/Vkuv7yr.png)
